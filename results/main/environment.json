@@ -1,0 +1,32 @@
+{
+  "python": "3.10.1",
+  "torch": "2.14.0",
+  "numpy": "2.2.6",
+  "platform": "macOS-14.5-arm64-arm-64bit",
+  "device": "cpu",
+  "threads": 2,
+  "started_utc": "2026-10-31T19:39:10.992325+00:00",
+  "official_commit": "aab5dde0bc1bdd4410f687dad404c87b31808f90",
+  "args": {
+    "variants": [
+      "ln",
+      "official",
+      "own",
+      "none"
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "epochs": 25,
+    "batch_size": 256,
+    "train_size": 12000,
+    "val_size": 2000,
+    "lr": 0.003,
+    "threads": 2,
+    "device": "cpu",
+    "out": "results/main",
+    "overwrite": false
+  }
+}

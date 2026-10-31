@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/jiachenzhu/DyT",
+  "commit": "aab5dde0bc1bdd4410f687dad404c87b31808f90",
+  "author_file": "third_party/DyT/dynamic_tanh.py",
+  "author_file_sha256": "609a1f4412d1d570c74d4deb725436fda3322a3bbb05c1d2c6a0de6b7b6c5039",
+  "author_file_modified": false,
+  "license": "MIT",
+  "executed": "DynamicTanh and convert_ln_to_dyt in TinyViT, 3 seeds on MNIST",
+  "not_executed": "Original ImageNet main.py/engine.py pipeline"
+}

@@ -1,0 +1,50 @@
+{
+  "ln": {
+    "n_seeds": 3,
+    "test_accuracy_mean_pct": 95.10333333333334,
+    "test_accuracy_std_pct": 0.39119475115769675,
+    "mean_train_seconds": 35.21692568034632,
+    "parameters": 41770,
+    "accuracy_per_seed_pct": [
+      95.39999999999999,
+      94.66,
+      95.25
+    ]
+  },
+  "official": {
+    "n_seeds": 3,
+    "test_accuracy_mean_pct": 92.99000000000001,
+    "test_accuracy_std_pct": 0.5350700888668725,
+    "mean_train_seconds": 39.644601861335104,
+    "parameters": 41775,
+    "accuracy_per_seed_pct": [
+      93.38,
+      93.21000000000001,
+      92.38
+    ]
+  },
+  "own": {
+    "n_seeds": 3,
+    "test_accuracy_mean_pct": 92.99000000000001,
+    "test_accuracy_std_pct": 0.5350700888668725,
+    "mean_train_seconds": 37.45317393065974,
+    "parameters": 41775,
+    "accuracy_per_seed_pct": [
+      93.38,
+      93.21000000000001,
+      92.38
+    ]
+  },
+  "none": {
+    "n_seeds": 3,
+    "test_accuracy_mean_pct": 94.15333333333332,
+    "test_accuracy_std_pct": 0.5162686639079791,
+    "mean_train_seconds": 31.61909704199449,
+    "parameters": 41290,
+    "accuracy_per_seed_pct": [
+      94.5,
+      94.39999999999999,
+      93.56
+    ]
+  }
+}

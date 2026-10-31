@@ -1,0 +1,17 @@
+{
+  "dataset": "MNIST",
+  "split_seed": 2025,
+  "n_train": 12000,
+  "n_val": 2000,
+  "n_test": 10000,
+  "train_mean": 0.13031385838985443,
+  "train_std": 0.30775171518325806,
+  "train_indices_sha256": "790ff0b9fa3f8ab25e25035b652ffe46c5f80e4a23796319724182c5c7dfa620",
+  "val_indices_sha256": "2954712fe375762ba5a312dc101858e6cd805e77a92e62aab1bc45558fe35b23",
+  "raw_sha256": {
+    "train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+    "train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+    "t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+    "t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+  }
+}

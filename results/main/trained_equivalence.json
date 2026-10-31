@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 11,
+    "n_test_samples": 1000,
+    "max_logit_abs_difference": 0.0,
+    "prediction_agreement": 1.0
+  },
+  {
+    "seed": 22,
+    "n_test_samples": 1000,
+    "max_logit_abs_difference": 0.0,
+    "prediction_agreement": 1.0
+  },
+  {
+    "seed": 33,
+    "n_test_samples": 1000,
+    "max_logit_abs_difference": 0.0,
+    "prediction_agreement": 1.0
+  }
+]

@@ -1,0 +1,11 @@
+test_full_model_equivalence_and_backbone (test_dyt.DyTTests) ... /Users/pavelnehaenko/Desktop/ИТМО/Validation_systems/venv/lib/python3.10/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+ok
+test_no_cross_element_dependency (test_dyt.DyTTests) ... ok
+test_numerical_gradient (test_dyt.DyTTests) ... ok
+test_reference_outputs_and_gradients (test_dyt.DyTTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.268s
+
+OK

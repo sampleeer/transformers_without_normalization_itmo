@@ -1,0 +1,24 @@
+# Локальное окружение и временная сборка документов
+.venv/
+venv/
+.build/
+.chart-data-*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Пробные запуски и повторные эксперименты
+results/smoke/
+results/smoke.log
+results/quick/
+results/repeat/
+
+# Авторский код включён как обычные файлы, без вложенного Git
+third_party/DyT/.git/
+
+# Архивы создаются отдельно от исходников
+*.zip

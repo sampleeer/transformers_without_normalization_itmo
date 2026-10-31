@@ -1,0 +1,20 @@
+{
+  "variant": "own",
+  "true_digit": null,
+  "predicted_digit": 7,
+  "top3": [
+    {
+      "digit": 7,
+      "softmax_score": 0.998267
+    },
+    {
+      "digit": 9,
+      "softmax_score": 0.001433
+    },
+    {
+      "digit": 2,
+      "softmax_score": 0.000139
+    }
+  ],
+  "note": "Softmax scores are not calibrated confidence estimates."
+}

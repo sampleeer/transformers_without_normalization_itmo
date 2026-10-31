@@ -1,0 +1,11 @@
+{
+  "variant": "official",
+  "seed": 33,
+  "parameters": 41775,
+  "best_epoch": 18,
+  "best_val_accuracy": 0.916,
+  "test_accuracy": 0.9238,
+  "test_loss": 0.26278436194360255,
+  "train_seconds": 43.58590662499773,
+  "checkpoint": "results/main/checkpoints/official_seed33.pt"
+}

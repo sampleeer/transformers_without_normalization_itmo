@@ -1,0 +1,11 @@
+{
+  "variant": "own",
+  "seed": 22,
+  "parameters": 41775,
+  "best_epoch": 20,
+  "best_val_accuracy": 0.9275,
+  "test_accuracy": 0.9321,
+  "test_loss": 0.24164677723944186,
+  "train_seconds": 35.89682354198885,
+  "checkpoint": "results/main/checkpoints/own_seed22.pt"
+}

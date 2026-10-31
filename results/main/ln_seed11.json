@@ -1,0 +1,11 @@
+{
+  "variant": "ln",
+  "seed": 11,
+  "parameters": 41770,
+  "best_epoch": 17,
+  "best_val_accuracy": 0.9495,
+  "test_accuracy": 0.954,
+  "test_loss": 0.18433353833593427,
+  "train_seconds": 39.8042722500104,
+  "checkpoint": "results/main/checkpoints/ln_seed11.pt"
+}

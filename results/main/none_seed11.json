@@ -1,0 +1,11 @@
+{
+  "variant": "none",
+  "seed": 11,
+  "parameters": 41290,
+  "best_epoch": 18,
+  "best_val_accuracy": 0.9375,
+  "test_accuracy": 0.945,
+  "test_loss": 0.22420151794441046,
+  "train_seconds": 31.854284166998696,
+  "checkpoint": "results/main/checkpoints/none_seed11.pt"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "variant": "ln",
+    "shape": [
+      64,
+      17,
+      48
+    ],
+    "median_us": 47.564957989379764,
+    "iqr_us": 0.08356198668480104,
+    "threads": 2,
+    "mode": "CPU float32 eager inference"
+  },
+  {
+    "variant": "own",
+    "shape": [
+      64,
+      17,
+      48
+    ],
+    "median_us": 156.4577101089526,
+    "iqr_us": 1.9008349045179633,
+    "threads": 2,
+    "mode": "CPU float32 eager inference"
+  },
+  {
+    "variant": "ln",
+    "shape": [
+      8,
+      128,
+      768
+    ],
+    "median_us": 292.70395491039375,
+    "iqr_us": 2.1851023484487064,
+    "threads": 2,
+    "mode": "CPU float32 eager inference"
+  },
+  {
+    "variant": "own",
+    "shape": [
+      8,
+      128,
+      768
+    ],
+    "median_us": 1917.2583997715265,
+    "iqr_us": 46.91049980465323,
+    "threads": 2,
+    "mode": "CPU float32 eager inference"
+  }
+]
