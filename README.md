@@ -1,4 +1,4 @@
-# Transformers without Normalization — комплект для сдачи
+# Transformers without Normalization
 
 Статья Jiachen Zhu, Xinlei Chen, Kaiming He, Yann LeCun, Zhuang Liu, **CVPR 2025 (A\*)**.
 DOI конференционной статьи: [10.1109/CVPR52734.2025.01388](https://doi.org/10.1109/CVPR52734.2025.01388).
