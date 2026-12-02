@@ -42,7 +42,8 @@ def main():
     out = ROOT / args.out
     (ROOT / ".build").mkdir(exist_ok=True)
     fig = ROOT / "figures"
-    fig.mkdir(exist_ok=True)
+    for group in ("training", "predictions", "robustness"):
+        (fig / group).mkdir(parents=True, exist_ok=True)
     rows = list(csv.DictReader((out / "metrics.csv").open()))
     variants = [v for v in ["ln", "official", "own", "none"] if any(r["variant"] == v for r in rows)]
     seeds = sorted(set(int(r["seed"]) for r in rows))
@@ -74,7 +75,7 @@ def main():
         a.legend(frameon=False)
         a.grid(alpha=.15)
     f.tight_layout()
-    f.savefig(fig / "learning_curves.png", dpi=180)
+    f.savefig(fig / "training" / "learning_curves.png", dpi=180)
     plt.close(f)
     f, ax = plt.subplots(figsize=(8, 4))
     means = [summary[v]["test_accuracy_mean_pct"] for v in variants]
@@ -85,7 +86,7 @@ def main():
     for i, m in enumerate(means):
         ax.text(i, m + std[i] + .3, f"{m:.2f} ± {std[i]:.2f}", ha="center", fontsize=10)
     f.tight_layout()
-    f.savefig(fig / "test_accuracy.png", dpi=180)
+    f.savefig(fig / "training" / "test_accuracy.png", dpi=180)
     plt.close(f)
     parts, manifest = load_data()
     x, y = parts["test"]
@@ -118,7 +119,7 @@ def main():
     ax.set(xticks=range(10), yticks=range(10), xlabel="Predicted digit", ylabel="True digit")
     f.colorbar(im, ax=ax, shrink=.8)
     f.tight_layout()
-    f.savefig(fig / "confusion_matrix.png", dpi=170)
+    f.savefig(fig / "predictions" / "confusion_matrix.png", dpi=170)
     plt.close(f)
     # По одному правильно распознанному примеру каждого класса, затем первые ошибки.
     selected = [int(torch.where((y == k) & (pred == y))[0][0]) for k in range(10)]
@@ -135,7 +136,7 @@ def main():
         examples.append({"test_index": idx, "true": y[idx].item(), "prediction": pred[idx].item(),
                          "softmax_score": probs[idx, pred[idx]].item(), "correct": bool(pred[idx] == y[idx])})
     f.tight_layout()
-    f.savefig(fig / "prediction_examples.png", dpi=180)
+    f.savefig(fig / "predictions" / "prediction_examples.png", dpi=180)
     plt.close(f)
     (out / "examples.json").write_text(json.dumps(examples, indent=2))
     # Дополнительный пример использования. Шум добавляется в исходном масштабе [0,1].
@@ -160,7 +161,7 @@ def main():
     ax.legend(frameon=False)
     ax.grid(alpha=.15)
     f.tight_layout()
-    f.savefig(fig / "noise_robustness.png", dpi=180)
+    f.savefig(fig / "robustness" / "noise_robustness.png", dpi=180)
     plt.close(f)
     f, ax = plt.subplots(figsize=(8, 4))
     for name in histories["own"][0][0]["alpha"]:
@@ -170,7 +171,7 @@ def main():
     ax.set(xlabel="Epoch", ylabel="Learned alpha (mean across 3 seeds)")
     ax.legend(frameon=False, fontsize=9, ncol=2)
     f.tight_layout()
-    f.savefig(fig / "alpha_evolution.png", dpi=180)
+    f.savefig(fig / "training" / "alpha_evolution.png", dpi=180)
     plt.close(f)
     # Только локальный CPU eager inference, без torch.compile и GPU.
     # Измеряется отдельный слой, а не полная сеть.
